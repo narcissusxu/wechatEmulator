@@ -1,0 +1,32 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境
+.venv/
+venv/
+env/
+ENV/
+
+# PyInstaller 打包产物
+build/
+dist/
+*.spec
+
+# IDE 配置
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# 项目数据文件（用户创建的 .wcp 工程文件）
+*.wcp
+
+# 打包图标资源（由 build.py 生成）
+build_assets/
+
+# 日志
+*.log
